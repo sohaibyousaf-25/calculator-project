@@ -31,7 +31,12 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+*   **TDD**: Does the plan include tasks for writing tests before implementation?
+*   **Python 3.12+**: Does the plan specify the use of Python 3.12+?
+*   **Type Hints**: Are there tasks to ensure type hints are used everywhere?
+*   **Clean Code**: Does the plan account for code reviews and refactoring to maintain clean code?
+*   **ADRs**: Are there tasks for creating ADRs for significant decisions?
+*   **OOP Principles**: Does the design adhere to SOLID, DRY, and KISS principles?
 
 ## Project Structure
 
